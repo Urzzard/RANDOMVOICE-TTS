@@ -1,0 +1,14 @@
+# Entorno
+.env
+venv/
+
+# Archivos generados
+config.json
+*.mp3
+calibration/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
